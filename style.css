@@ -1,0 +1,337 @@
+  #body{
+    background-color:black
+  }
+  @font-face {
+    font-family:Bungee-Regularttf;
+    src: url(fonts/Bungee-Regular.ttf);
+}
+#h1{
+    color: blueviolet;
+    font-family: Bungee-Regularttf;
+    font-size: 50px;
+    font-weight: 500;
+    font-style: oblique;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    word-spacing: 5px;
+    text-decoration: underline solid darkgray;
+    text-align: center;
+    text-indent: 50px;
+    text-shadow: 2px 6px 5px black;
+    
+}
+@font-face {
+    font-family: 1001fonts-festival-fruit-eulatxt;
+    src: url(fonts/1001fonts-festival-fruit-eula.txt);
+}
+.pop{
+    color: black;
+    font-family: 1001fonts-festival-fruit-eulatxt;
+    font-size: 30px;
+    font-weight: 500;
+    font-style: italic;
+    text-transform: capitalize;
+    text-decoration: underline solid yellowgreen;
+     letter-spacing: normal;
+     line-height: 50px;
+    word-spacing: normal;
+    text-align: center;
+    text-indent: 50px;
+    text-shadow: 3px 3px 6px grey;
+}
+ 
+  
+@font-face {
+    font-family: Bungee-Regularttf;
+    src: url(fonts/Bungee-Regular.ttf);
+}
+#head{
+    color: brown;
+    font-family: Bungee-Regularttf ;
+    font-size: 50px;
+    font-weight: 500;
+    font-style: oblique;
+    text-transform: uppercase;
+    text-decoration: underline solid yellow;
+    letter-spacing: 3px;
+    word-spacing: 5px;
+    text-align: center;
+    text-indent: 60px;
+    text-shadow: 2px 3px 4px goldenrod;
+}
+@font-face {
+    font-family: Festival\ Fruitttf;
+    src: url(fonts/Festival\ Fruit.ttf);
+}
+.iconic{
+    color: black;
+    font-family:Festival\ Fruitttf ;
+    font-size: 30px;
+    font-weight: 500;
+    font-style: italic;
+    text-transform: capitalize;
+    text-decoration: underline solid palegoldenrod;
+    line-height: 50px;
+    letter-spacing: 2px;
+    word-spacing: 2px;
+    text-align: center;
+    text-indent: 60px;
+    text-shadow: 2px 3px 5px grey;
+}
+ 
+ @font-face {
+    font-family: Bungee-Regularttf;
+    src: url(fonts/Bungee-Regular.ttf);
+ }
+#imagination{
+    color: aquamarine;
+    font-family:Bungee-Regularttf ;
+    font-size: 50px;
+    font-weight: 500;
+    font-style: oblique;
+    text-transform: uppercase;
+    text-decoration: underline solid grey;
+    letter-spacing: 2px;
+    word-spacing: 2px;
+    text-align: center;
+    text-indent: 50px;
+    text-shadow: 2px 3px 5px black;
+}
+@font-face {
+    font-family: Maximootf;
+    src: url(fonts/Maximo.otf);
+}
+.UNICEF{
+    color: black;
+    font-family:Maximootf ;
+    font-weight:500;
+    font-size: 30px;
+    font-style: italic;
+    text-transform: capitalize;
+    text-decoration: underline solid lawngreen;
+    line-height: 40px;
+    letter-spacing: 2px;
+    word-spacing: 1px;
+    text-align: center;
+    text-indent: 70px;
+    text-shadow: 3px 4px 5px royalblue;
+}
+@font-face {
+    font-family: Bungee-Regularttf;
+    src: url(fonts/Bungee-Regular.ttf);
+}
+#active{
+    color: cornflowerblue;
+    font-family: Bungee-Regularttf;
+    font-size: 50px;
+    font-weight: 500;
+    font-style: oblique;
+    text-transform: uppercase;
+    text-decoration: underline solid royalblue;
+    letter-spacing: 2px;
+    word-spacing: 2px;
+    text-align: center;
+    text-indent: 70px;
+    text-shadow: 4px 4px 5px black;
+}
+@font-face {
+    font-family:DancingScript-VariableFont_wghtttf;
+    src: url(fonts/DancingScript-VariableFont_wght.ttf);
+}
+.captured{
+    color: black;
+    font-family:DancingScript-VariableFont_wghtttf ;
+    font-size: 30px;
+    font-weight: 500;
+    font-style: italic;
+    text-transform: capitalize;
+    text-decoration: underline solid palevioletred;
+    line-height: 50px;
+    letter-spacing: 2px;
+    word-spacing: 2px;
+    text-align: center;
+    text-indent: 70px;
+    text-shadow: 3px 4px 5px rgb(208, 245, 154);
+}
+ @font-face {
+    font-family:Bungee-Regularttf ;
+    src: url(fonts/Bungee-Regular.ttf);
+ }
+ #charset{
+    color: darkgray;
+    font-family:Bungee-Regularttf ;
+    font-weight: 500;
+    font-size: 50px;
+    font-style: oblique;
+    text-transform: uppercase;
+    text-decoration: underline solid skyblue;
+    letter-spacing: 3px;
+    word-spacing: 3px;
+    text-align: center;
+    text-indent: 70px;
+    text-shadow: 2px 3px 4px black;
+ }
+ @font-face {
+    font-family: DancingScript-VariableFont_wghtttf;
+    src: url(fonts/DancingScript-VariableFont_wght.ttf);
+ }
+ .hardware{
+    color: black;
+    font-family:DancingScript-VariableFont_wghtttf ;
+    font-size: 30px;
+    font-weight: 500;
+    font-style: italic;
+    text-transform: capitalize;
+    text-decoration: underline solid salmon;
+    line-height: 60px;
+    letter-spacing: 2px;
+    word-spacing: 3px;
+    text-align: center;
+    text-indent: 70px;
+    text-shadow: 3px 3px 5px gray;
+ }
+ 
+   #reading{
+    height: 400px;
+    width: 420px;
+   }
+   #readingbook{
+    height: 400px;
+    width: 400px
+   }
+   #readinghobby{
+    height: 400px;
+    width: 420px;
+   }
+ #cat{
+    height: 400px;
+    width: 400px;
+ }
+ #caty{
+    height: 400px;
+    width: 420px;
+ }
+ #cutie{
+    height: 400px;
+    width: 420px;
+ }
+ #fff{
+    width: 420px;
+    height: 400px;
+ }
+ #father{
+    width: 420px;
+    height: 400px;
+ }
+ #faather{
+    height: 400px;
+    width: 400px;
+ }
+ #selena{
+    height: 400px;
+    width: 400px;
+ }
+ #Selena{
+    width: 420px;
+    height: 400px;
+ }
+ #SELENA{
+    width: 420px;
+    height: 400px;
+ }
+ #CS{
+    height: 400px;
+    width: 420px;
+ }
+ #cs{
+    height: 400px;
+    width: 410px;
+ }
+ #CSCS{
+    width: 410px;
+    height: 400px;
+
+ }
+ #sec1{
+    background-color: rgb(222, 120, 222);
+ }
+ #sec2{
+    background-color: rgb(222, 120, 222);
+ }
+ #sec3{
+    background-color: rgb(251, 146, 251);
+ }
+ #sec4{
+    background-color: rgb(235, 128, 235);
+ }
+ #sec5{
+    background-color: rgb(237, 134, 237);
+ }
+ #sec6{
+    background-color: rgb(242, 159, 242);
+ }
+ #color{
+    text-decoration: none;
+    color: black;
+ }
+ #lorem{
+    text-decoration: none;
+    color: black;
+ }
+ #insta{
+    color: black;
+    text-decoration: none;
+ }
+ #link{
+    text-align: center;
+    line-height: 40px;
+    text-indent: 50px;
+ }
+ #id{
+    text-align: center;
+    line-height: 20px;
+    text-indent: 50px;
+ }
+ #instagram{
+    text-align: center;
+    line-height: 30px;
+    text-indent: 50px;
+ }
+ .section1{
+   color:  #333;
+    font-size: 25px;
+   text-decoration: none;
+   font-weight: 600;
+    text-shadow: 2px 2px 8px rgba(230, 120, 120, 0.1);
+ }
+ .section2{
+   color:  #333;
+    font-size: 25px;
+   text-decoration: none;
+   font-weight: 600;
+    text-shadow: 2px 2px 8px rgba(230, 120, 120, 0.1);
+ }
+ .section3{
+   color:  #333;;
+    font-size: 25px;
+   text-decoration: none;
+   font-weight: 600;
+    text-shadow: 2px 2px 8px rgba(230, 120, 120, 0.1);
+ }
+ .section4{
+   color:  #333;;
+    font-size: 25px;
+   text-decoration: none;
+   font-weight: 600;
+    text-shadow: 2px 2px 8px rgba(230, 120, 120, 0.1);
+ }
+ .section5{
+   color:  #333;;
+   font-size: 25px;
+   text-decoration: none;
+   font-weight: 600;
+   text-shadow: 2px 2px 8px rgba(230, 120, 120, 0.1);
+ }
+#secsec{
+   background-color: rgb(230, 167, 230);
+}
